@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang= en>
+<head>
+  <meta charset=UTF-8 />
+  <meta name=viewport content=width=device-width initial-scale=1 />
+  <title>Dashboard - EDITH</title>
+  <link rel=stylesheet href=../assets/css/styles.css />
+</head>
+<body>
+  <header class=container role=banner>
+    <nav class=nav>
+      <a class=logo href=../index.html>EDITH</a>
+      <div class=nav-actions>
+        <a class=btn href=../index.html>Home</a>
+      </div>
+    </nav>
+  </header>
+  <main class=container role=main>
+    <h1>Dashboard</h1>
+    <div class=kpis>
+      <div class=kpi><h4>Assets</h4><div class=value>142</div></div>
+      <div class=kpi><h4>Due this month</h4><div class=value>18</div></div>
+      <div class=kpi><h4>Certificates (30d)</h4><div class=value>54</div></div>
+    </div>
+    <div class=grid cols-3 style=margin-top:16px>
+      <div class=card><h3>Upcoming calibrations</h3><ul id=todo></ul></div>
+      <div class=card><h3>Assets overview</h3><div id=assets></div></div>
+      <div class=card><h3>Certificates</h3><div id=certs></div></div>
+    </div>
+  </main>
+  <script src=../assets/js/main.js></script>
+</body>
+</html>
